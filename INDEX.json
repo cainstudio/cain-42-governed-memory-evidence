@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  "e380m-shared-memory-2026-11-26",
+  "e381m-shared-memory-missions-2026-11-26",
+  "e382m-writer-quorum-2026-11-26",
+  "e383m-durable-memory-2026-11-26",
+  "e384m-effect-intent-2026-11-26",
+  "e391m-quorum-sealed-memory-2026-11-26",
+  "e392m-two-host-memory-2026-11-26",
+  "e393m-quorum-ordered-memory-2026-11-26",
+  "e394m-compaction-2026-11-26",
+  "e395m-selective-disclosure-2026-11-26",
+  "e397m-client-enforced-scope-2026-11-26",
+  "e398m-revocation-freshness-2026-11-26"
+ ]
+}
